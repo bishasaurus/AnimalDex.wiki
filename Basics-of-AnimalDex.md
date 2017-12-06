@@ -1,5 +1,5 @@
 Welcome to the AnimalDex wiki!
-AnimalDex is a simple and efficient Java-application to write animals on a table, and filter them with various possibilities. Add animals, search animals and reset search, that's what AnimalDex is all about! Must-have for all animal lovers!
+AnimalDex is a simple and efficient Java-application to write animals on a table, and filter them with various possibilities. Add animals, search animals and reset search, that's what AnimalDex is all about! Must-have for all animal lovers, who want to organize their animals better!
 
 Table of contents:
 1. Installation
@@ -16,7 +16,7 @@ Table of contents:
   
   ![Alt text](https://github.com/bishasaurus/AnimalDex/blob/master/screenshot1.png)
   
-  Type animal information and choose its species to add it to the table via the Add-button:
+  Type animal information and choose its species to add it to the table via the Add-button. Note that you cannot include special characters or spaces in names and colors.
   
   ![Alt text](https://github.com/bishasaurus/AnimalDex/blob/master/screenshot%204.png)
   
