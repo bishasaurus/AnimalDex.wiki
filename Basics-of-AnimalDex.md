@@ -8,7 +8,7 @@ Table of contents:
 
 <b>Installation</b>
   
-  Download the .zip file, extract it, and open and run the whole project on Eclipse or other Java platform.
+  Download the .zip file, extract it, and open and run the whole project on Eclipse or other Java platform. There are several ways to run the program, but all the necessary files in right locations are included.
   
 <b>Usage</b>
   
